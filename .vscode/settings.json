@@ -1,0 +1,9 @@
+{
+    "stm32-for-vscode.armToolchainPath": "/usr/bin",
+    "files.associations": {
+        "*.embeddedhtml": "html",
+        "debug.h": "c",
+        "string.h": "c",
+        "st7735.h": "c"
+    }
+}
